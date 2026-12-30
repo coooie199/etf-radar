@@ -1,0 +1,68 @@
+﻿etf_code,name,tracking_name,fund_type,reason_zh,issuer_tracking_name_found,last_shares_date,last_nav_date,trading_suspension_status
+511030,公司债,中债-中高等级公司债利差因子财富(总值)指数,指数型-固收,债券指数需确认提供方正式代码、期限及全价／净价／财富口径；现有同名证据不足以确认同一指数,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+511090,30年国债,中债-30年期国债财富(总值)指数,指数型-固收,债券指数需确认提供方正式代码、期限及全价／净价／财富口径；现有同名证据不足以确认同一指数,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+511520,政金债,中债-7-10年政策性金融债全价(总值)指数,指数型-固收,债券指数需确认提供方正式代码、期限及全价／净价／财富口径；现有同名证据不足以确认同一指数,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+512090,MSCI易基,MSCI中国A股国际通指数,指数型-股票,MSCI正式标识及币种／收益变体尚未完成提供方交叉核实；官方页面实测返回Challenge Validation，不用搜索摘要代替正式目录,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+512160,MSCI基金,MSCI中国A股国际通指数,指数型-股票,MSCI正式标识及币种／收益变体尚未完成提供方交叉核实；官方页面实测返回Challenge Validation，不用搜索摘要代替正式目录,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+512180,建信MSCI,MSCI中国A股国际通指数,指数型-股票,MSCI正式标识及币种／收益变体尚未完成提供方交叉核实；官方页面实测返回Challenge Validation，不用搜索摘要代替正式目录,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+512360,MSCI国际,MSCI中国A股国际指数,指数型-股票,MSCI正式标识及币种／收益变体尚未完成提供方交叉核实；官方页面实测返回Challenge Validation，不用搜索摘要代替正式目录,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+512380,MSCI中国,MSCI中国A股人民币指数,指数型-股票,MSCI正式标识及币种／收益变体尚未完成提供方交叉核实；官方页面实测返回Challenge Validation，不用搜索摘要代替正式目录,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+512520,MSCIETF,MSCI中国A股国际通指数,指数型-股票,MSCI正式标识及币种／收益变体尚未完成提供方交叉核实；官方页面实测返回Challenge Validation，不用搜索摘要代替正式目录,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+512990,MSCIA股,MSCI中国A股国际通指数,指数型-股票,MSCI正式标识及币种／收益变体尚未完成提供方交叉核实；官方页面实测返回Challenge Validation，不用搜索摘要代替正式目录,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+513350,油气ETF,S&P Oil & Gas Exploration & Production Select Industry,指数型-海外股票,标普道琼斯正式代号及币种／收益版本待核实；官方产品目录和方法文件本次请求403，不能套用已核实的标普500代号,False,2026-12-28,2026-12-25,not_inferred_from_missing_mapping
+513400,道琼斯,道琼斯工业平均指数,指数型-海外股票,境外／其他指数正式代号和收益版本尚未完成提供方与发行人双重核实；不按相似名称或行情软件代号猜测,True,2026-12-28,2026-12-25,not_inferred_from_missing_mapping
+513630,XD香港红,标普港股通低波红利指数,指数型-股票,标普道琼斯正式代号及币种／收益版本待核实；官方产品目录和方法文件本次请求403，不能套用已核实的标普500代号,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+513730,东南亚,新交所泛东南亚科技指数,指数型-海外股票,境外／其他指数正式代号和收益版本尚未完成提供方与发行人双重核实；不按相似名称或行情软件代号猜测,True,2026-12-28,2026-12-25,not_inferred_from_missing_mapping
+513800,东证ETF,东证指数,指数型-海外股票,境外／其他指数正式代号和收益版本尚未完成提供方与发行人双重核实；不按相似名称或行情软件代号猜测,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+513850,美国50,MSCI USA 50 Index,指数型-海外股票,MSCI正式标识及币种／收益变体尚未完成提供方交叉核实；官方页面实测返回Challenge Validation，不用搜索摘要代替正式目录,False,2026-12-28,2026-12-25,not_inferred_from_missing_mapping
+515160,MSCI招商,MSCI中国A股国际通指数,指数型-股票,MSCI正式标识及币种／收益变体尚未完成提供方交叉核实；官方页面实测返回Challenge Validation，不用搜索摘要代替正式目录,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+515450,红利50,标普中国A股大盘红利低波50指数,指数型-股票,标普道琼斯正式代号及币种／收益版本待核实；官方产品目录和方法文件本次请求403，不能套用已核实的标普500代号,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+515770,MSCIAETF,MSCI中国A股人民币指数,指数型-股票,MSCI正式标识及币种／收益变体尚未完成提供方交叉核实；官方页面实测返回Challenge Validation，不用搜索摘要代替正式目录,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+515910,质量ETF,MSCI中国A股国际质量指数,指数型-股票,MSCI正式标识及币种／收益变体尚未完成提供方交叉核实；官方页面实测返回Challenge Validation，不用搜索摘要代替正式目录,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+518600,上海金,上海金,指数型-其他,商品实际合约／定价基准待核实，非申万股票指数；黄金现货、上海金集中定价与期货指数不能混用,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+518660,工银黄金,黄金9999,指数型-其他,商品实际合约／定价基准待核实，非申万股票指数；黄金现货、上海金集中定价与期货指数不能混用,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+518680,金ETF,上海金,指数型-其他,商品实际合约／定价基准待核实，非申万股票指数；黄金现货、上海金集中定价与期货指数不能混用,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+518800,黄金基金,黄金9999,指数型-其他,商品实际合约／定价基准待核实，非申万股票指数；黄金现货、上海金集中定价与期货指数不能混用,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+518850,黄金9999,黄金9999,指数型-其他,商品实际合约／定价基准待核实，非申万股票指数；黄金现货、上海金集中定价与期货指数不能混用,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+518860,上海金E,上海金,指数型-其他,商品实际合约／定价基准待核实，非申万股票指数；黄金现货、上海金集中定价与期货指数不能混用,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+518880,黄金ETF,黄金9999,指数型-其他,商品实际合约／定价基准待核实，非申万股票指数；黄金现货、上海金集中定价与期货指数不能混用,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+518890,中银黄金,上海金,指数型-其他,商品实际合约／定价基准待核实，非申万股票指数；黄金现货、上海金集中定价与期货指数不能混用,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+520580,新兴亚洲,iEdge Emerging Asia Select 50 Index,指数型-海外股票,境外／其他指数正式代号和收益版本尚未完成提供方与发行人双重核实；不按相似名称或行情软件代号猜测,False,2026-12-28,2026-12-25,not_inferred_from_missing_mapping
+520610,港红利指,标普港股通低波红利指数,指数型-股票,标普道琼斯正式代号及币种／收益版本待核实；官方产品目录和方法文件本次请求403，不能套用已核实的标普500代号,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+520870,巴西ETF,巴西BOVESPA,指数型-海外股票,境外／其他指数正式代号和收益版本尚未完成提供方与发行人双重核实；不按相似名称或行情软件代号猜测,False,2026-12-28,2026-12-25,not_inferred_from_missing_mapping
+560050,MSCIA50,MSCI中国A50互联互通人民币指数,指数型-股票,MSCI正式标识及币种／收益变体尚未完成提供方交叉核实；官方页面实测返回Challenge Validation，不用搜索摘要代替正式目录,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+561450,华泰红利,标普中国A股大盘红利低波50指数,指数型-股票,标普道琼斯正式代号及币种／收益版本待核实；官方产品目录和方法文件本次请求403，不能套用已核实的标普500代号,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+562060,标普红利,标普中国A股红利机会指数,指数型-股票,标普道琼斯正式代号及币种／收益版本待核实；官方产品目录和方法文件本次请求403，不能套用已核实的标普500代号,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+563000,中国A50,MSCI中国A50互联互通人民币指数,指数型-股票,MSCI正式标识及币种／收益变体尚未完成提供方交叉核实；官方页面实测返回Challenge Validation，不用搜索摘要代替正式目录,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+563280,A50增强,MSCI中国A50互联互通人民币指数,指数型-股票,MSCI正式标识及币种／收益变体尚未完成提供方交叉核实；官方页面实测返回Challenge Validation，不用搜索摘要代替正式目录,True,2026-12-28,2026-11-24,not_inferred_from_missing_mapping
+158039,港股通红利低波ETF广发,标普港股通低波红利港币指数,指数型-股票,标普道琼斯正式代号及币种／收益版本待核实；官方产品目录和方法文件本次请求403，不能套用已核实的标普500代号,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+159100,巴西ETF华夏,巴西BOVESPA,指数型-海外股票,境外／其他指数正式代号和收益版本尚未完成提供方与发行人双重核实；不按相似名称或行情软件代号猜测,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+159117,港股通红利低波ETF鹏华,标普港股通低波红利指数,指数型-股票,标普道琼斯正式代号及币种／收益版本待核实；官方产品目录和方法文件本次请求403，不能套用已核实的标普500代号,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+159118,港股通红利低波ETF华夏,标普港股通低波红利指数,指数型-股票,标普道琼斯正式代号及币种／收益版本待核实；官方产品目录和方法文件本次请求403，不能套用已核实的标普500代号,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+159188,红利100ETF景顺,标普中国A股红利100指数,指数型-股票,标普道琼斯正式代号及币种／收益版本待核实；官方产品目录和方法文件本次请求403，不能套用已核实的标普500代号,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+159220,港股通红利低波ETF华宝,标普港股通低波红利指数,指数型-股票,标普道琼斯正式代号及币种／收益版本待核实；官方产品目录和方法文件本次请求403，不能套用已核实的标普500代号,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+159502,标普生物科技ETF嘉实,标普生物科技精选行业指数,指数型-海外股票,标普道琼斯正式代号及币种／收益版本待核实；官方产品目录和方法文件本次请求403，不能套用已核实的标普500代号,True,2026-12-28,2026-12-25,not_inferred_from_missing_mapping
+159509,纳指科技ETF景顺,纳斯达克科技市值加权指数,指数型-海外股票,境外／其他指数正式代号和收益版本尚未完成提供方与发行人双重核实；不按相似名称或行情软件代号猜测,True,2026-12-28,2026-12-25,not_inferred_from_missing_mapping
+159518,标普油气ETF嘉实,S&P Oil & Gas Exploration & Production Select Industry,指数型-海外股票,标普道琼斯正式代号及币种／收益版本待核实；官方产品目录和方法文件本次请求403，不能套用已核实的标普500代号,False,2026-12-28,2026-12-25,not_inferred_from_missing_mapping
+159529,标普消费ETF景顺,标普500消费精选指数,指数型-海外股票,标普道琼斯正式代号及币种／收益版本待核实；官方产品目录和方法文件本次请求403，不能套用已核实的标普500代号,True,2026-12-28,2026-12-25,not_inferred_from_missing_mapping
+159577,美国50ETF汇添富,MSCI USA 50 Index,指数型-海外股票,MSCI正式标识及币种／收益变体尚未完成提供方交叉核实；官方页面实测返回Challenge Validation，不用搜索摘要代替正式目录,False,2026-12-28,2026-12-25,not_inferred_from_missing_mapping
+159601,A50ETF华夏,MSCI中国A50互联互通人民币指数,指数型-股票,MSCI正式标识及币种／收益变体尚未完成提供方交叉核实；官方页面实测返回Challenge Validation，不用搜索摘要代替正式目录,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+159602,中国A50ETF南方,MSCI中国A50互联互通人民币指数,指数型-股票,MSCI正式标识及币种／收益变体尚未完成提供方交叉核实；官方页面实测返回Challenge Validation，不用搜索摘要代替正式目录,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+159621,ESGETF国泰,MSCI CHINA A RMB ESG UNIVERSAL INDEX,指数型-股票,MSCI正式标识及币种／收益变体尚未完成提供方交叉核实；官方页面实测返回Challenge Validation，不用搜索摘要代替正式目录,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+159649,国开债ETF华安,中债-1-5年国开行债券全价(总值)指数,指数型-固收,债券指数需确认提供方正式代码、期限及全价／净价／财富口径；现有同名证据不足以确认同一指数,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+159650,国开债ETF博时,中债-0-3年国开行债券全价(总值)指数,指数型-固收,债券指数需确认提供方正式代码、期限及全价／净价／财富口径；现有同名证据不足以确认同一指数,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+159651,国开债ETF平安,中债-0-3年国开行债券全价(总值)指数,指数型-固收,债券指数需确认提供方正式代码、期限及全价／净价／财富口径；现有同名证据不足以确认同一指数,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+159709,物联网ETF工银,深圳物联网50指数,指数型-股票,境外／其他指数正式代号和收益版本尚未完成提供方与发行人双重核实；不按相似名称或行情软件代号猜测,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+159812,黄金ETF前海开源,黄金9999,指数型-其他,商品实际合约／定价基准待核实，非申万股票指数；黄金现货、上海金集中定价与期货指数不能混用,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+159822,新经济ETF银华,标普中国新经济行业指数,指数型-海外股票,标普道琼斯正式代号及币种／收益版本待核实；官方产品目录和方法文件本次请求403，不能套用已核实的标普500代号,False,2026-12-28,2026-12-24,not_inferred_from_missing_mapping
+159830,金ETF天弘,上海金,指数型-其他,商品实际合约／定价基准待核实，非申万股票指数；黄金现货、上海金集中定价与期货指数不能混用,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+159831,金ETF嘉实,上海金,指数型-其他,商品实际合约／定价基准待核实，非申万股票指数；黄金现货、上海金集中定价与期货指数不能混用,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+159834,金ETF南方,上海金,指数型-其他,商品实际合约／定价基准待核实，非申万股票指数；黄金现货、上海金集中定价与期货指数不能混用,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+159934,黄金ETF易方达,黄金9999,指数型-其他,商品实际合约／定价基准待核实，非申万股票指数；黄金现货、上海金集中定价与期货指数不能混用,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+159937,黄金ETF博时,黄金9999,指数型-其他,商品实际合约／定价基准待核实，非申万股票指数；黄金现货、上海金集中定价与期货指数不能混用,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+159980,有色ETF大成,上期有色金属指数,指数型-其他,商品实际合约／定价基准待核实，非申万股票指数；黄金现货、上海金集中定价与期货指数不能混用,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+159981,能源化工ETF建信,易盛郑商所能源化工指数A,指数型-其他,商品实际合约／定价基准待核实，非申万股票指数；黄金现货、上海金集中定价与期货指数不能混用,True,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+159985,豆粕ETF华夏,大商所豆粕期货价格指数,指数型-其他,商品实际合约／定价基准待核实，非申万股票指数；黄金现货、上海金集中定价与期货指数不能混用,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+512490,N红利100,中证红利低波动100指数,指数型-股票,境外／其他指数正式代号和收益版本尚未完成提供方与发行人双重核实；不按相似名称或行情软件代号猜测,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+513790,N港低波,恒生港股通红利低波动指数,指数型-股票,已取得的恒生目录与发行人跟踪名称尚无唯一一致对应，需排查名称版本／更名及有效期,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping
+158077,港股通金融ETF广发,中证港股通内地金融港元指数,指数型-股票,境外／其他指数正式代号和收益版本尚未完成提供方与发行人双重核实；不按相似名称或行情软件代号猜测,False,2026-12-28,2026-12-28,not_inferred_from_missing_mapping

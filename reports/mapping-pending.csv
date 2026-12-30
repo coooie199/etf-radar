@@ -1,0 +1,68 @@
+﻿etf_code,name,fund_type,index_code,index_name,verification_status,mapping_source,relation_note
+511030,公司债,指数型-固收,,中债-中高等级公司债利差因子财富(总值)指数,pending,https://fundf10.eastmoney.com/jbgk_511030.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+511090,30年国债,指数型-固收,,中债-30年期国债财富(总值)指数,pending,https://fundf10.eastmoney.com/jbgk_511090.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+511520,政金债,指数型-固收,,中债-7-10年政策性金融债全价(总值)指数,pending,https://fundf10.eastmoney.com/jbgk_511520.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+512090,MSCI易基,指数型-股票,,MSCI中国A股国际通指数,pending,https://fundf10.eastmoney.com/jbgk_512090.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+512160,MSCI基金,指数型-股票,,MSCI中国A股国际通指数,pending,https://fundf10.eastmoney.com/jbgk_512160.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+512180,建信MSCI,指数型-股票,,MSCI中国A股国际通指数,pending,https://fundf10.eastmoney.com/jbgk_512180.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+512360,MSCI国际,指数型-股票,,MSCI中国A股国际指数,pending,https://fundf10.eastmoney.com/jbgk_512360.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+512380,MSCI中国,指数型-股票,,MSCI中国A股人民币指数,pending,https://fundf10.eastmoney.com/jbgk_512380.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+512520,MSCIETF,指数型-股票,,MSCI中国A股国际通指数,pending,https://fundf10.eastmoney.com/jbgk_512520.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+512990,MSCIA股,指数型-股票,,MSCI中国A股国际通指数,pending,https://fundf10.eastmoney.com/jbgk_512990.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+513350,油气ETF,指数型-海外股票,,S&P Oil & Gas Exploration & Production Select Industry,pending,https://fundf10.eastmoney.com/jbgk_513350.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+513400,道琼斯,指数型-海外股票,,道琼斯工业平均指数,pending,https://fundf10.eastmoney.com/jbgk_513400.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+513630,XD香港红,指数型-股票,,标普港股通低波红利指数,pending,https://fundf10.eastmoney.com/jbgk_513630.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+513730,东南亚,指数型-海外股票,,新交所泛东南亚科技指数,pending,https://fundf10.eastmoney.com/jbgk_513730.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+513800,东证ETF,指数型-海外股票,,东证指数,pending,https://fundf10.eastmoney.com/jbgk_513800.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+513850,美国50,指数型-海外股票,,MSCI USA 50 Index,pending,https://fundf10.eastmoney.com/jbgk_513850.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+515160,MSCI招商,指数型-股票,,MSCI中国A股国际通指数,pending,https://fundf10.eastmoney.com/jbgk_515160.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+515450,红利50,指数型-股票,,标普中国A股大盘红利低波50指数,pending,https://fundf10.eastmoney.com/jbgk_515450.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+515770,MSCIAETF,指数型-股票,,MSCI中国A股人民币指数,pending,https://fundf10.eastmoney.com/jbgk_515770.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+515910,质量ETF,指数型-股票,,MSCI中国A股国际质量指数,pending,https://fundf10.eastmoney.com/jbgk_515910.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+518600,上海金,指数型-其他,,上海金,pending,https://fundf10.eastmoney.com/jbgk_518600.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+518660,工银黄金,指数型-其他,,黄金9999,pending,https://fundf10.eastmoney.com/jbgk_518660.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+518680,金ETF,指数型-其他,,上海金,pending,https://fundf10.eastmoney.com/jbgk_518680.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+518800,黄金基金,指数型-其他,,黄金9999,pending,https://fundf10.eastmoney.com/jbgk_518800.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+518850,黄金9999,指数型-其他,,黄金9999,pending,https://fundf10.eastmoney.com/jbgk_518850.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+518860,上海金E,指数型-其他,,上海金,pending,https://fundf10.eastmoney.com/jbgk_518860.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+518880,黄金ETF,指数型-其他,,黄金9999,pending,https://fundf10.eastmoney.com/jbgk_518880.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+518890,中银黄金,指数型-其他,,上海金,pending,https://fundf10.eastmoney.com/jbgk_518890.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+520580,新兴亚洲,指数型-海外股票,,iEdge Emerging Asia Select 50 Index,pending,https://fundf10.eastmoney.com/jbgk_520580.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+520610,港红利指,指数型-股票,,标普港股通低波红利指数,pending,https://fundf10.eastmoney.com/jbgk_520610.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+520870,巴西ETF,指数型-海外股票,,巴西BOVESPA,pending,https://fundf10.eastmoney.com/jbgk_520870.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+560050,MSCIA50,指数型-股票,,MSCI中国A50互联互通人民币指数,pending,https://fundf10.eastmoney.com/jbgk_560050.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+561450,华泰红利,指数型-股票,,标普中国A股大盘红利低波50指数,pending,https://fundf10.eastmoney.com/jbgk_561450.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+562060,标普红利,指数型-股票,,标普中国A股红利机会指数,pending,https://fundf10.eastmoney.com/jbgk_562060.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+563000,中国A50,指数型-股票,,MSCI中国A50互联互通人民币指数,pending,https://fundf10.eastmoney.com/jbgk_563000.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+563280,A50增强,指数型-股票,,MSCI中国A50互联互通人民币指数,pending,https://fundf10.eastmoney.com/jbgk_563280.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+158039,港股通红利低波ETF广发,指数型-股票,,标普港股通低波红利港币指数,pending,https://fundf10.eastmoney.com/jbgk_158039.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159100,巴西ETF华夏,指数型-海外股票,,巴西BOVESPA,pending,https://fundf10.eastmoney.com/jbgk_159100.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159117,港股通红利低波ETF鹏华,指数型-股票,,标普港股通低波红利指数,pending,https://fundf10.eastmoney.com/jbgk_159117.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159118,港股通红利低波ETF华夏,指数型-股票,,标普港股通低波红利指数,pending,https://fundf10.eastmoney.com/jbgk_159118.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159188,红利100ETF景顺,指数型-股票,,标普中国A股红利100指数,pending,https://fundf10.eastmoney.com/jbgk_159188.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159220,港股通红利低波ETF华宝,指数型-股票,,标普港股通低波红利指数,pending,https://fundf10.eastmoney.com/jbgk_159220.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159502,标普生物科技ETF嘉实,指数型-海外股票,,标普生物科技精选行业指数,pending,https://fundf10.eastmoney.com/jbgk_159502.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159509,纳指科技ETF景顺,指数型-海外股票,,纳斯达克科技市值加权指数,pending,https://fundf10.eastmoney.com/jbgk_159509.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159518,标普油气ETF嘉实,指数型-海外股票,,S&P Oil & Gas Exploration & Production Select Industry,pending,https://fundf10.eastmoney.com/jbgk_159518.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159529,标普消费ETF景顺,指数型-海外股票,,标普500消费精选指数,pending,https://fundf10.eastmoney.com/jbgk_159529.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159577,美国50ETF汇添富,指数型-海外股票,,MSCI USA 50 Index,pending,https://fundf10.eastmoney.com/jbgk_159577.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159601,A50ETF华夏,指数型-股票,,MSCI中国A50互联互通人民币指数,pending,https://fundf10.eastmoney.com/jbgk_159601.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159602,中国A50ETF南方,指数型-股票,,MSCI中国A50互联互通人民币指数,pending,https://fundf10.eastmoney.com/jbgk_159602.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159621,ESGETF国泰,指数型-股票,,MSCI CHINA A RMB ESG UNIVERSAL INDEX,pending,https://fundf10.eastmoney.com/jbgk_159621.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159649,国开债ETF华安,指数型-固收,,中债-1-5年国开行债券全价(总值)指数,pending,https://fundf10.eastmoney.com/jbgk_159649.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159650,国开债ETF博时,指数型-固收,,中债-0-3年国开行债券全价(总值)指数,pending,https://fundf10.eastmoney.com/jbgk_159650.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159651,国开债ETF平安,指数型-固收,,中债-0-3年国开行债券全价(总值)指数,pending,https://fundf10.eastmoney.com/jbgk_159651.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159709,物联网ETF工银,指数型-股票,,深圳物联网50指数,pending,https://fundf10.eastmoney.com/jbgk_159709.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159812,黄金ETF前海开源,指数型-其他,,黄金9999,pending,https://fundf10.eastmoney.com/jbgk_159812.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159822,新经济ETF银华,指数型-海外股票,,标普中国新经济行业指数,pending,https://fundf10.eastmoney.com/jbgk_159822.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159830,金ETF天弘,指数型-其他,,上海金,pending,https://fundf10.eastmoney.com/jbgk_159830.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159831,金ETF嘉实,指数型-其他,,上海金,pending,https://fundf10.eastmoney.com/jbgk_159831.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159834,金ETF南方,指数型-其他,,上海金,pending,https://fundf10.eastmoney.com/jbgk_159834.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159934,黄金ETF易方达,指数型-其他,,黄金9999,pending,https://fundf10.eastmoney.com/jbgk_159934.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159937,黄金ETF博时,指数型-其他,,黄金9999,pending,https://fundf10.eastmoney.com/jbgk_159937.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159980,有色ETF大成,指数型-其他,,上期有色金属指数,pending,https://fundf10.eastmoney.com/jbgk_159980.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159981,能源化工ETF建信,指数型-其他,,易盛郑商所能源化工指数A,pending,https://fundf10.eastmoney.com/jbgk_159981.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+159985,豆粕ETF华夏,指数型-其他,,大商所豆粕期货价格指数,pending,https://fundf10.eastmoney.com/jbgk_159985.html,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+512490,N红利100,,,,unmatched,,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+513790,N港低波,,,,unmatched,,历史生效期仍需逐日期核验；当前表不承诺整年映射有效
+158077,港股通金融ETF广发,,,,unmatched,,历史生效期仍需逐日期核验；当前表不承诺整年映射有效

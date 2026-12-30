@@ -1,0 +1,117 @@
+{
+  "verified_workspace": "D:\\coooie\\2026实习\\ETF\\ETF-radar-demo",
+  "targets": [
+    {
+      "path": "backend\\chrome-etf-quadrant-test",
+      "bytes": 11866737,
+      "files": 176
+    },
+    {
+      "path": "backend\\chrome-etf-quadrant-test-2",
+      "bytes": 11866755,
+      "files": 176
+    },
+    {
+      "path": "backend\\chrome-etf-quadrant-test-3",
+      "bytes": 11866747,
+      "files": 176
+    },
+    {
+      "path": "backend\\chrome-product-audit",
+      "bytes": 11867527,
+      "files": 176
+    },
+    {
+      "path": "backend\\chrome-test-profile",
+      "bytes": 11868191,
+      "files": 176
+    },
+    {
+      "path": "browser-check\\profile",
+      "bytes": 12014610,
+      "files": 214
+    },
+    {
+      "path": "browser-check\\profile-final",
+      "bytes": 11863522,
+      "files": 175
+    },
+    {
+      "path": "browser-check\\profile-probe",
+      "bytes": 11864981,
+      "files": 176
+    },
+    {
+      "path": "browser-check\\profile-real",
+      "bytes": 7010151,
+      "files": 175
+    },
+    {
+      "path": "browser-check\\profile-real-mobile",
+      "bytes": 6766509,
+      "files": 174
+    },
+    {
+      "path": "browser-check\\profile-real-mobile-2",
+      "bytes": 11865249,
+      "files": 176
+    },
+    {
+      "path": "browser-check\\radar-profile",
+      "bytes": 12008666,
+      "files": 212
+    },
+    {
+      "path": "browser-check\\radar-profile-test",
+      "bytes": 8670624,
+      "files": 244
+    },
+    {
+      "path": "browser-check\\radar-profile-test-current",
+      "bytes": 15763878,
+      "files": 269
+    },
+    {
+      "path": "backend\\__pycache__",
+      "bytes": 303940,
+      "files": 80
+    },
+    {
+      "path": "browser-check\\page.html",
+      "bytes": 16798,
+      "files": 1
+    },
+    {
+      "path": "browser-check\\radar-interaction-check.html",
+      "bytes": 13523,
+      "files": 1
+    },
+    {
+      "path": "browser-check\\real-radar-desktop.png",
+      "bytes": 88850,
+      "files": 1
+    },
+    {
+      "path": "browser-check\\real-radar-final.html",
+      "bytes": 228101,
+      "files": 1
+    },
+    {
+      "path": "browser-check\\real-radar-mobile-fixed.png",
+      "bytes": 54541,
+      "files": 1
+    },
+    {
+      "path": "browser-check\\real-radar-mobile.png",
+      "bytes": 55427,
+      "files": 1
+    },
+    {
+      "path": "browser-check\\stderr.txt",
+      "bytes": 278,
+      "files": 1
+    }
+  ],
+  "bytes": 157925605,
+  "files": 2782
+}

@@ -1,33 +1,102 @@
-name: Publish ETF Radar
+name: 数据验证与源码部署
 on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      update_data:
+        description: 获取最新交易日数据并重算
+        type: boolean
+        default: true
+  schedule:
+    - cron: '50 22 * * 0-4'
+    - cron: '20 5,13 * * 1-5'
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 concurrency:
-  group: pages
+  group: etf-radar-publication
   cancel-in-progress: false
+env:
+  PYTHONUTF8: '1'
+  ETF_MODEL_ENABLED: '0'
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    environment:
-      name: github-pages
-      url: ${{ steps.publish.outputs.page_url }}
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-python@v6
         with:
-          python-version: '3.11'
-      - name: Unpack and verify reviewed snapshot
-        run: python deploy/unpack.py
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: 检查编码和已发布数据
+        run: |
+          python tests/check_encoding.py
+          python tests/test_encoding_gate.py
+          python tests/test_public_data.py
+      - name: 恢复可重建计算输入
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.update_data) || contains(github.event.head_commit.message, '[refresh]')
+        run: python backend/hydrate_research.py
+      - name: 官方优先增量采集并重算
+        id: refresh
+        continue-on-error: true
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.update_data) || contains(github.event.head_commit.message, '[refresh]')
+        run: python backend/cloud_update.py
+      - name: 复核事件生效和拆分边界
+        if: steps.refresh.outcome == 'success'
+        run: python backend/test_event_rules.py
+      - name: 保存通过验证的输入
+        if: steps.refresh.outcome == 'success'
+        run: python backend/persist_research.py
+      - name: 失败时恢复上一份数据并标注原因
+        if: steps.refresh.outcome == 'failure'
+        run: |
+          git restore --source=HEAD -- data
+          git clean -fd -- data/public
+          python backend/release_failure_status.py
+      - name: 发布前再次检查
+        run: |
+          python tests/check_encoding.py
+          python tests/test_public_data.py
+          python backend/build_site.py
+      - name: 浏览器交互与移动限速测试
+        run: |
+          python -m http.server 8000 --directory _site > /tmp/etf-http.log 2>&1 &
+          python tests/browser_lazy.py --url http://127.0.0.1:8000/
+          python tests/browser_lazy.py --url http://127.0.0.1:8000/ --phone
+      - name: 写回数据与运行报告
+        if: steps.refresh.outcome == 'success' || steps.refresh.outcome == 'failure'
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add data reports
+          if ! git diff --cached --quiet; then
+            git commit -m '自动更新：已验证数据或失败状态 [skip ci]'
+            git push
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: update-and-browser-audit
+          path: |
+            update-run.json
+            update-failure.json
+            browser-check/*performance.json
+            browser-check/*lazy.png
+            reports/AUTOMATED_UPDATE.md
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
-      - name: Publish
-        id: publish
-        uses: actions/deploy-pages@v4
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deploy
