@@ -1,5 +1,5 @@
 # 净值待披露与退市分类
 
-{'nav_pending_t1': 38, 'nav_missing_requires_review': 2, 'liquidating': 1}
+{'nav_pending_t1': 37, 'nav_missing_requires_review': 2, 'liquidating': 1}
 
 按海外股票基金资料与最近净值日期判定待补数；正式五日申赎仍只使用同日净值。退市基金保留历史，但在生效日起退出当日活跃成员。跨退市窗口采用存续成员可比子集，并非已观察完整市场资金。

@@ -91,10 +91,10 @@
 
 ## 数据与版本
 
-版本 b46d1ca0ed05585d4829cd9b3afa403a1ae47f53ac1c8d57cddc80f4e99fa07a。行业数值及逐ETF来源见[事实包](../backend/agent-attribution-facts.json)。
-- backend/latest-industry-estimate.json SHA256 76937448a17d8b3ccae42754e394a21bf63bbd6d005772cc46a7f411713f07a6
+版本 19846554f3a3a106d28d1044a7dc35c7db4929f7a18fb7597c775a2eae3bc754。行业数值及逐ETF来源见[事实包](../backend/agent-attribution-facts.json)。
+- backend/latest-industry-estimate.json SHA256 0904f009decddaefaf7789e74fd48540fd587a83a61a9d1d4e89ed095e892860
 - backend/latest-industry-drilldown.json SHA256 f72a5cefca291156d5d6d58ed4d354f9123ca55dc9439c9c854d0f2b1649fa62
-- backend/sw-industry-price-history.json SHA256 c77f02fe35b19eba5d5a39441bd407eb43b2db57fdfe20fa0e0cc6df26dddb84
+- backend/sw-industry-price-history.json SHA256 800183591f4204000393b9fe0eb0d0b888b3f665063baa4c91deadf1722cbd07
 
 ## 覆盖与限制
 

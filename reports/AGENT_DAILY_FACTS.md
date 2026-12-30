@@ -13,6 +13,6 @@
 |综合|-0.0697|-7.42%|126|
 |美容护理|+0.9016|-4.91%|245|
 
-数据见[逐行业原始计算](../backend/latest-industry-estimate.json)。SHA256 76937448a17d8b3ccae42754e394a21bf63bbd6d005772cc46a7f411713f07a6。
+数据见[逐行业原始计算](../backend/latest-industry-estimate.json)。SHA256 0904f009decddaefaf7789e74fd48540fd587a83a61a9d1d4e89ed095e892860。
 资金可算 1354 只，权重可用 1262 只。未分配 6.6872 亿元。
 流入与流出同时发生无法证明资金从一个行业转到了另一个行业。

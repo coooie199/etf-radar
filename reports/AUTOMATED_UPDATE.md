@@ -4,14 +4,20 @@
 {
   "as_of": "2026-12-29",
   "previous_valid_date": "2026-12-29",
-  "started_at_beijing": "2026-12-30T16:12:16.164417+08:00",
+  "started_at_beijing": "2026-12-30T16:29:06.314808+08:00",
   "run_kind": "cloud_incremental",
   "steps": [
     "audit_nav_pending",
     "audit_share_nav_jumps",
     "build_rolling_radar",
     "build_etf_flows",
-    "build_sector_crossborder"
+    "build_sector_crossborder",
+    "build_latest_industry",
+    "test_latest_industry",
+    "build_attribution",
+    "verify_rolling_latest",
+    "build_disclosed_industry_history",
+    "build_industry_drilldown"
   ],
   "production_sla_met": false,
   "nav": {
@@ -19,15 +25,7 @@
     "fallback_requested": 44,
     "issues": [
       {
-        "code": "159501",
-        "reason": "missing"
-      },
-      {
         "code": "159329",
-        "reason": "missing"
-      },
-      {
-        "code": "159509",
         "reason": "missing"
       },
       {
@@ -35,7 +33,11 @@
         "reason": "missing"
       },
       {
-        "code": "159518",
+        "code": "159501",
+        "reason": "missing"
+      },
+      {
+        "code": "159509",
         "reason": "missing"
       },
       {
@@ -43,11 +45,11 @@
         "reason": "missing"
       },
       {
-        "code": "159529",
+        "code": "159518",
         "reason": "missing"
       },
       {
-        "code": "159561",
+        "code": "159529",
         "reason": "missing"
       },
       {
@@ -55,11 +57,11 @@
         "reason": "missing"
       },
       {
-        "code": "159577",
+        "code": "159561",
         "reason": "missing"
       },
       {
-        "code": "159607",
+        "code": "159577",
         "reason": "missing"
       },
       {
@@ -71,11 +73,11 @@
         "reason": "missing"
       },
       {
-        "code": "159659",
+        "code": "159607",
         "reason": "missing"
       },
       {
-        "code": "159687",
+        "code": "159659",
         "reason": "missing"
       },
       {
@@ -83,11 +85,7 @@
         "reason": "missing"
       },
       {
-        "code": "159696",
-        "reason": "missing"
-      },
-      {
-        "code": "159822",
+        "code": "159687",
         "reason": "missing"
       },
       {
@@ -99,11 +97,15 @@
         "reason": "missing"
       },
       {
+        "code": "513030",
+        "reason": "missing"
+      },
+      {
         "code": "513050",
         "reason": "missing"
       },
       {
-        "code": "513080",
+        "code": "159822",
         "reason": "missing"
       },
       {
@@ -123,15 +125,19 @@
         "reason": "missing"
       },
       {
-        "code": "513030",
+        "code": "513080",
         "reason": "missing"
       },
       {
-        "code": "513360",
+        "code": "513350",
         "reason": "missing"
       },
       {
         "code": "513390",
+        "reason": "missing"
+      },
+      {
+        "code": "513360",
         "reason": "missing"
       },
       {
@@ -143,7 +149,11 @@
         "reason": "missing"
       },
       {
-        "code": "513350",
+        "code": "513730",
+        "reason": "missing"
+      },
+      {
+        "code": "513850",
         "reason": "missing"
       },
       {
@@ -151,11 +161,7 @@
         "reason": "missing"
       },
       {
-        "code": "513730",
-        "reason": "missing"
-      },
-      {
-        "code": "513850",
+        "code": "520580",
         "reason": "missing"
       },
       {
@@ -167,15 +173,11 @@
         "reason": "missing"
       },
       {
-        "code": "520870",
-        "reason": "missing"
-      },
-      {
-        "code": "520580",
-        "reason": "missing"
-      },
-      {
         "code": "530080",
+        "reason": "missing"
+      },
+      {
+        "code": "520870",
         "reason": "missing"
       },
       {
@@ -209,11 +211,11 @@
           "reason": "missing"
         },
         {
-          "code": "563280",
+          "code": "530080",
           "reason": "missing"
         },
         {
-          "code": "530080",
+          "code": "563280",
           "reason": "missing"
         }
       ],
@@ -241,117 +243,16 @@
   },
   "index_issues": [],
   "new_funds_pending_review": {},
-  "industry_price_issues": [
-    {
-      "code": "sw-801880",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801880&period=DAY ("
-    },
-    {
-      "code": "sw-801030",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801030&period=DAY ("
-    },
-    {
-      "code": "sw-801750",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801750&period=DAY ("
-    },
-    {
-      "code": "sw-801710",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801710&period=DAY ("
-    },
-    {
-      "code": "sw-801170",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801170&period=DAY ("
-    },
-    {
-      "code": "sw-801980",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801980&period=DAY ("
-    },
-    {
-      "code": "sw-801140",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801140&period=DAY ("
-    },
-    {
-      "code": "sw-801080",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801080&period=DAY ("
-    },
-    {
-      "code": "sw-801970",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801970&period=DAY ("
-    },
-    {
-      "code": "sw-801130",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801130&period=DAY ("
-    },
-    {
-      "code": "sw-801200",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801200&period=DAY ("
-    },
-    {
-      "code": "sw-801790",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801790&period=DAY ("
-    },
-    {
-      "code": "sw-801770",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801770&period=DAY ("
-    },
-    {
-      "code": "sw-801110",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801110&period=DAY ("
-    },
-    {
-      "code": "sw-801180",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801180&period=DAY ("
-    },
-    {
-      "code": "sw-801960",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801960&period=DAY ("
-    },
-    {
-      "code": "sw-801050",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801050&period=DAY ("
-    },
-    {
-      "code": "sw-801730",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801730&period=DAY ("
-    },
-    {
-      "code": "sw-801150",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801150&period=DAY ("
-    },
-    {
-      "code": "sw-801720",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801720&period=DAY ("
-    },
-    {
-      "code": "sw-801210",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801210&period=DAY ("
-    },
-    {
-      "code": "sw-801740",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801740&period=DAY ("
-    },
-    {
-      "code": "sw-801160",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801160&period=DAY ("
-    },
-    {
-      "code": "sw-801120",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801120&period=DAY ("
-    },
-    {
-      "code": "sw-801230",
-      "reason": "HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /institute-sw/api/index_publish/trend/?swindexcode=801230&period=DAY ("
-    }
-  ],
+  "industry_price_issues": [],
   "announcement_check": {
     "requested_codes": 1767,
-    "checked_codes": 388,
+    "checked_codes": 299,
     "result": "partial"
   },
-  "announcement_candidates": 121,
-  "result": "failed",
-  "finished_at_beijing": "2026-12-30T16:20:43.070068+08:00",
-  "failure_reason": "CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/etf-radar/etf-radar/backend/build_latest_industry.py']' returned non-zero exit status 1."
+  "announcement_candidates": 90,
+  "result": "partial",
+  "finished_at_beijing": "2026-12-30T16:43:50.969061+08:00",
+  "note": "有效输入已重算；缺失单列。现有已审核映射与事件保留，新公告和新基金待人工复核。"
 }
 ```
 
