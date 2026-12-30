@@ -1,0 +1,3 @@
+-r requirements.txt
+# Optional acquisition utilities; core calculations use normalized public inputs.
+akshare>=1.17

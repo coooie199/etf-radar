@@ -4,12 +4,12 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent;S=ROOT/'repository';OUT=ROOT/'backend/deploy-build/source-upload'
 def allowed(p):
     r=p.relative_to(S);parts=r.parts
-    if parts[0] in ('data',):return p.suffix in ('.json','.csv')
+    if parts[0] in ('data',):return p.suffix in ('.json','.csv') or r.as_posix()=='data/research/certificates/sws-ca-bundle.pem'
     if parts[0] in ('backend','agent','tests'):return p.suffix=='.py' and '__pycache__' not in parts
     if parts[0]=='frontend':return p.suffix in ('.html','.css','.js')
     if parts[0] in ('docs','reports'):return p.suffix in ('.md','.csv','.json')
     if parts[0]=='.github':return p.suffix in ('.yml','.yaml')
-    return r.as_posix() in ('README.md','requirements.txt','.gitignore')
+    return r.as_posix() in ('README.md','requirements.txt','requirements-research.txt','.gitignore')
 def main():
     OUT.mkdir(parents=True,exist_ok=True);entries=[];inventory=[];batches=[];size=0
     def flush():

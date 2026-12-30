@@ -97,6 +97,19 @@ def check(url,phone,port):
         b.js("document.querySelector('#load-state button').click()")
         b.wait("document.querySelectorAll('#disclosed-rows tr').length===31 && document.getElementById('load-state').hidden")
         results['manual_retry_recovers']=True
+        # Actual browser download, outside the measured initial-load budget.
+        downloads=ROOT/'browser-check'/('downloads-'+str(port));downloads.mkdir(exist_ok=True)
+        b.call('Browser.setDownloadBehavior',{'behavior':'allow','downloadPath':str(downloads)})
+        b.js("document.querySelector('a[download][href$=\".csv\"]').click()")
+        end=time.time()+30;files=[]
+        while time.time()<end:
+            files=list(downloads.glob('*.csv'))
+            if files:break
+            time.sleep(.1)
+        assert files,'CSV download did not finish'
+        payload=files[0].read_text(encoding='utf-8-sig')
+        assert len(payload)>10 and '\ufffd' not in payload,'Invalid CSV encoding'
+        results['csv_browser_download']=True
         return {'url':url,'mobile':phone,'network':'1.6Mbps / 150ms latency, CPU 4x' if phone else 'unthrottled','first':first,'checks':results}
     finally:b.close()
 if __name__=='__main__':

@@ -3,7 +3,6 @@ import json,time,re,unicodedata
 from pathlib import Path
 from datetime import datetime,timezone
 from collections import defaultdict
-import akshare as ak
 from decimal import Decimal
 ROOT=Path(__file__).resolve().parent
 OUT=ROOT/'industry-exposure';OUT.mkdir(exist_ok=True)
@@ -13,6 +12,7 @@ def cache_current(path,observed):
 def stock_name(value):
     return re.sub(r'^(?:\*?ST|XD|XR|DR)','',re.sub(r'\s+','',unicodedata.normalize('NFKC',str(value))).upper())
 def main():
+    import akshare as ak
     observed=datetime.now(timezone.utc).isoformat()
     catalog=ak.index_realtime_sw(symbol='一级行业')
     if len(catalog)!=31:raise ValueError('Expected 31 official SW first-level indices')

@@ -5,6 +5,9 @@ ROOT=Path(__file__).resolve().parent.parent;B=ROOT/'backend';SEED=ROOT/'data/res
 def read(p):return json.loads(p.read_text(encoding='utf8'))
 def dump(p,v):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(v,ensure_ascii=False,separators=(',',':')),encoding='utf8')
 def main():
+    certificate=SEED/'certificates/sws-ca-bundle.pem'
+    if certificate.exists():
+        target=B/'industry-exposure/pit-seed/sws-ca-bundle.pem';target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(certificate,target)
     for p in (SEED/'config').rglob('*.json'):
         target=B/p.relative_to(SEED/'config');target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(p,target)
     for p in (SEED/'cni-prices').glob('*.json'):

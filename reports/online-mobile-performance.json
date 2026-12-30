@@ -1,0 +1,41 @@
+{
+  "url": "https://coooie199.github.io/etf-radar/",
+  "mobile": true,
+  "network": "1.6Mbps / 150ms latency, CPU 4x",
+  "first": {
+    "ready_ms": 3062,
+    "transfer_bytes": 66285,
+    "requests": 9,
+    "fcp_ms": 1632,
+    "urls": [
+      "https://coooie199.github.io/etf-radar/",
+      "https://coooie199.github.io/etf-radar/frontend/radar.css",
+      "https://coooie199.github.io/etf-radar/frontend/loader.js",
+      "https://coooie199.github.io/etf-radar/data/public/manifest.json",
+      "https://coooie199.github.io/favicon.ico",
+      "https://coooie199.github.io/etf-radar/data/public/latest.json?v=95728a035e88e996",
+      "https://coooie199.github.io/etf-radar/data/public/modules/DAILY_UPDATE_STATUS.json?v=95728a035e88e996",
+      "https://coooie199.github.io/etf-radar/data/public/modules/MARKET_COMPLETION.json?v=95728a035e88e996",
+      "https://coooie199.github.io/etf-radar/frontend/radar.js"
+    ]
+  },
+  "checks": {
+    "first_screen": true,
+    "initial_under_2mb": true,
+    "no_page_horizontal_overflow": true,
+    "index": true,
+    "index_paged": true,
+    "retry_after_503": true,
+    "ETF": true,
+    "ETF_paged": true,
+    "historical_industry": true,
+    "drill_index": true,
+    "drill_ETF": true,
+    "mapping_paged": true,
+    "mapping_search": true,
+    "failed_load_visible": true,
+    "old_data_retained": true,
+    "manual_retry_recovers": true,
+    "csv_browser_download": true
+  }
+}

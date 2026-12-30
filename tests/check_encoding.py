@@ -1,7 +1,7 @@
 """UTF-8/replacement-character gate; never attempts to decode binary files."""
 import sys,subprocess,codecs
 from pathlib import Path
-EXT={'.py','.js','.css','.html','.md','.json','.csv','.yml','.yaml','.txt','.toml','.ini'}
+EXT={'.py','.js','.css','.html','.md','.json','.csv','.yml','.yaml','.txt','.toml','.ini','.pem'}
 SKIP={'.git','__pycache__','node_modules','.venv','browser-check','agent-data','archive','dist','_site'}
 def check(root):
     errors=[];count=0

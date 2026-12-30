@@ -37,6 +37,7 @@ jobs:
           python tests/check_encoding.py
           python tests/test_encoding_gate.py
           python tests/test_cached_shares.py
+          python tests/test_optional_imports.py
           python tests/test_public_data.py
       - name: 恢复可重建计算输入
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.update_data) || contains(github.event.head_commit.message, '[refresh]')
