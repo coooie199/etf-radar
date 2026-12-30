@@ -59,9 +59,9 @@ def check(url,phone,port):
         assert not any('/dates/' in u and any(n in u for n in ('ETF','DRILLDOWN','ROLLING_RADAR')) for u in first['urls']),first
         results={'first_screen':True,'initial_under_2mb':True}
         results['no_page_horizontal_overflow']=b.js('document.documentElement.scrollWidth<=innerWidth+1')
-        assert results['no_page_horizontal_overflow'],'Page overflows viewport'
         shot=b.call('Page.captureScreenshot',{'format':'png','captureBeyondViewport':False})
         (ROOT/'browser-check'/('mobile-lazy.png' if phone else 'desktop-lazy.png')).write_bytes(base64.b64decode(shot['data']))
+        assert results['no_page_horizontal_overflow'],b.js("JSON.stringify({width:innerWidth,scroll:document.documentElement.scrollWidth,offenders:[...document.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>innerWidth+2).slice(0,8).map(e=>({id:e.id,tag:e.tagName,right:e.getBoundingClientRect().right}))})")
         b.fail_limit=1
         b.call('Fetch.enable',{'patterns':[{'urlPattern':'*ROLLING_RADAR.json*','requestStage':'Request'}]})
         b.js("document.querySelector('[data-main-view=\"index\"]').click()")

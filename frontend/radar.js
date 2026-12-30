@@ -301,8 +301,8 @@
   date.value=String(Math.max(0,data.snapshots.findIndex(s=>s.as_of===window.LATEST_INDUSTRY?.as_of)));
   $('status-badge').textContent=`部分覆盖 · 数据截止 ${data.snapshots.at(-1).as_of}`;
   $('update-status').textContent=['success','partial'].includes(updateStatus?.result)
-    ? `${updateStatus.result==='partial'?'部分更新':'更新完成'}：${updateStatus.finished_at_beijing.slice(0,16).replace('T',' ')} 北京时间 · 数据 ${updateStatus.as_of}`
-    : updateStatus?.result==='failed' ? `更新失败，保留 ${data.snapshots.at(-1).as_of} 已验证数据：${updateStatus.failure_reason||'请查看更新记录'}` : '尚无自动更新验收记录';
+    ? `${updateStatus.collection_warnings?.length?'同日缓存重算':updateStatus.result==='partial'?'部分更新':'更新完成'}：${updateStatus.finished_at_beijing.slice(0,16).replace('T',' ')} 北京时间 · 数据 ${updateStatus.as_of}`
+    : updateStatus?.result==='failed' ? `更新失败，保留 ${data.snapshots.at(-1).as_of} 已验证数据：${updateStatus.public_reason||'数据源暂不可用或未通过校验，详见更新报告'}` : '尚无自动更新验收记录';
   if(window.SUPPLEMENT_STATUS){const h=window.SUPPLEMENT_STATUS;
     if(h.recent_collection?.result?.startsWith('finished')&&h.recent_collection.end===data.snapshots.at(-1).as_of&&(!updateStatus?.as_of||h.recent_collection.end>updateStatus.as_of)){
       $('update-status').textContent=`增量补采已完成 · 数据 ${h.recent_collection.end}，仍有缺口；定时更新验收未通过`;

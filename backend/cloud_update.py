@@ -8,6 +8,7 @@ from datetime import datetime,timedelta,timezone
 from decimal import Decimal as D
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent;B=ROOT/'backend';TZ=timezone(timedelta(hours=8))
+COLLECTION_WARNINGS=[]
 def read(p):return json.loads(p.read_text(encoding='utf8'))
 def dump(p,v):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(v,ensure_ascii=False,separators=(',',':')),encoding='utf8')
 def run(name,*args,timeout=1200):
@@ -17,7 +18,15 @@ def positive(v,zero=False):
     if not value.is_finite() or value<0 or (value==0 and not zero):raise ValueError('Invalid number')
     return str(value)
 def shares(db,day):
-    run('collect_daily_shares','--date',day,timeout=180)
+    try:run('collect_daily_shares','--date',day,timeout=180)
+    except (subprocess.CalledProcessError,subprocess.TimeoutExpired,RuntimeError) as e:
+        cached=dict(db.execute('SELECT code,exchange FROM shares WHERE date=?',(day,)))
+        valid_day=read(ROOT/'data/public/manifest.json')['latest']
+        # Reuse only the already published exact observation day. Never carry
+        # yesterday's shares forward to manufacture a new trading day.
+        if day!=valid_day or len(cached)<1000:raise
+        COLLECTION_WARNINGS.append({'source':'official_shares','date':day,'status':'cached_exact_verified_day','reason':type(e).__name__,'rows':len(cached),'note':'仅复用同观察日已验证记录，不代表新交易日新增披露'})
+        return cached
     rows=[(r['SEC_CODE'],day,str(D(positive(r['TOT_VOL'],True))*10000),'SSE',str(r['TOT_VOL']),'万份','×10000','https://query.sse.com.cn/commonQuery.do') for r in read(B/'industry-raw'/('sse-'+day+'.json'))['result']]
     rows.extend((r['code'],day,positive(r['shares'],True),'SZSE',str(r['shares']),'份','×1',r['source']) for r in read(B/'szse-shares.json') if r['date']==day)
     if len(rows)<1000 or len(rows)!=len({r[0] for r in rows}):raise ValueError('Share coverage/duplicate gate failed')
@@ -102,12 +111,13 @@ def main():
         if not args.offline_check:
             with sqlite3.connect(B/'history.sqlite') as db:
                 codes=shares(db,day);state['nav']=nav(db,day,codes)
+                state['collection_warnings']=list(COLLECTION_WARNINGS)
                 state['nav_delayed_backfill']={}
                 for past in [d for d in calendar if d<day][-2:]:
                     prior_codes=dict(db.execute('SELECT code,exchange FROM shares WHERE date=?',(past,)))
                     state['nav_delayed_backfill'][past]=nav(db,past,prior_codes)
                 state['index_issues']=indices(db,day)
-            run('refresh_universe_daily','--date',day)
+            if not COLLECTION_WARNINGS:run('refresh_universe_daily','--date',day)
             run('collect_profiles',timeout=240);run('audit_unmapped');run('build_mapping_ledger')
             # Newly seen codes are explicitly pending until reviewed; never name-guess.
             state['new_funds_pending_review']=read(B/'universe.json').get('daily_refresh',{})
